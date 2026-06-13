@@ -1,0 +1,40 @@
+/* 2572015 - Steven Theodore Alden */
+
+body {
+    background-color: #f5f6fa;
+    min-height: 100vh;
+}
+
+.card {
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+}
+
+.card-title {
+    font-weight: 700;
+    color: #222;
+}
+
+.komentar-card {
+    background-color: #fff;
+}
+
+.komentar-card:hover {
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    transition: box-shadow 0.2s;
+}
+
+.btn-primary {
+    background-color: #5c6bc0;
+    border-color: #5c6bc0;
+}
+
+.btn-primary:hover {
+    background-color: #3949ab;
+    border-color: #3949ab;
+}
+
+.form-control:focus {
+    border-color: #5c6bc0;
+    box-shadow: 0 0 0 0.2rem rgba(92, 107, 192, 0.25);
+}
